@@ -1,5 +1,12 @@
 # Nœud LoRa ESP32-C3 SuperMini + Ra-02 (SX1278 433 MHz)
 
+
+<img width="510" height="411" alt="image" src="https://github.com/user-attachments/assets/828ab00c-ccd2-4b7d-a4cd-72cbd67351db" />
+
+la puce sx1278 
+
+<img width="357" height="272" alt="image" src="https://github.com/user-attachments/assets/eb1d064e-a63b-4247-8992-b623ad978cb0" />
+
 Projet KiCad (format KiCad 7, s'ouvre directement dans KiCad 8 et 9) : schéma + PCB 2 couches routé.
 
 ## Contenu
@@ -69,3 +76,5 @@ Avec la bibliothèque `LoRa` de Sandeep Mistry : `SPI.begin(7, 8, 9, 10); LoRa.s
 - Empreinte du SuperMini : 2 × 8 broches au pas de 2,54 mm, rangées espacées de 15,24 mm, broche 1 = 5V côté USB. Le contour en sérigraphie est indicatif ; vérifiez avec votre module avant de commander.
 - Le Ra-02 utilise l'empreinte officielle KiCad `RF_Module:Ai-Thinker-Ra-01-LoRa` (même gabarit que le Ra-01).
 - Au premier ouverture dans KiCad 8/9, le fichier est converti au nouveau format : acceptez l'enregistrement.
+
+  https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-pratique#pcb-pour-lora
