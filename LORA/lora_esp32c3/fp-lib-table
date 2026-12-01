@@ -1,0 +1,3 @@
+(fp_lib_table
+  (lib (name "lora_board")(type "KiCad")(uri "${KIPRJMOD}/lora_board.pretty")(options "")(descr "Empreintes du projet"))
+)

@@ -1,0 +1,10 @@
+Repere;Quantite;Valeur;Empreinte;Remarque
+U1;1;ESP32-C3 SuperMini;2x8 broches 2.54 mm, rangees 15.24 mm;Sur 2 barrettes femelles 1x8 (amovible) ou soude direct
+U2;1;Ai-Thinker Ra-02 (SX1278 433 MHz);RF_Module:Ai-Thinker-Ra-01-LoRa (CMS castellations 2 mm);Antenne 433 MHz sur le connecteur IPEX/U.FL du module
+C1;1;10 uF 10 V ceramique X5R/X7R;0805;Decouplage Ra-02
+C2;1;100 nF ceramique;0805;Decouplage Ra-02
+R1;1;4.7 kOhm;0805;Pull-up SDA (optionnelle si l'ecran/capteur en a deja)
+R2;1;4.7 kOhm;0805;Pull-up SCL (optionnelle si l'ecran/capteur en a deja)
+J1;1;Barrette 1x4 2.54 mm;PinHeader_1x04_P2.54mm_Vertical;I2C ecran : GND 3V3 SCL SDA
+J2;1;Barrette 1x4 2.54 mm;PinHeader_1x04_P2.54mm_Vertical;I2C capteur : GND 3V3 SCL SDA
+H1-H4;4;Trou M3;MountingHole_3.2mm_M3;Non plaque
