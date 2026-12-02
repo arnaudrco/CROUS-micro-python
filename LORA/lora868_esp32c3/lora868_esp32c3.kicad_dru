@@ -1,0 +1,6 @@
+(version 1)
+# Le connecteur SMA a montage en bord de carte : ses pastilles touchent volontairement le bord.
+(rule "SMA_bord_de_carte"
+  (constraint edge_clearance (min 0mm))
+  (severity ignore)
+  (condition "A.Parent == 'J3' || B.Parent == 'J3'"))
