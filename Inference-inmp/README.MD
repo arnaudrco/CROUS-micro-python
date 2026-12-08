@@ -1,9 +1,17 @@
-# Baregraph
+# Inference
 
 <img width="521" height="399" alt="image" src="https://github.com/user-attachments/assets/908906e4-1f75-429f-ba09-3095fedf3ee9" />
  
-afficher l'amplitude du son (rms) 
+## Minimal example of multi-impulse inference with Arduino IDE and ESP-EYE
 
-<img width="166" height="163" alt="image" src="https://github.com/user-attachments/assets/7e56b3a8-7373-45b7-af70-72d8b8d58120" />
+Place this folder to your Arduino libraries folder.
 
+Restart the Arduino IDE.
 
+Find the folder name in Examples. There choose esp32_multi_impulse example.
+
+Choose ESP32 Wrover Module as your board, then upload the sketch.
+
+Say ON to start FOMO inference and OFF to stop it.
+
+**NOTE:** Keyword spotting model might need some more training - or decreasing slice size.
