@@ -1,5 +1,11 @@
 # Inference
 
+
+Il existe des micros intelligents ; nous allons fabriquer les nôtres ; maquette avec INMP441 avec esp32s3 
+
+<img width="394" height="348" alt="image" src="https://github.com/user-attachments/assets/6eac799a-9551-4c55-87d6-a78f9eb5721b" />
+
+
 ## test micro seul
 
 #define I2S_WS 5
