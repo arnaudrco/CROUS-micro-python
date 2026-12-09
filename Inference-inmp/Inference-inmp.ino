@@ -1,13 +1,15 @@
+// test INMP441 sans classification
 
 #include <driver/i2s.h>
 
-#define I2S_WS 15
-#define I2S_SD 14
-#define I2S_SCK 16
+#define I2S_WS 5
+#define I2S_SD 4
+#define I2S_SCK 6
 #define I2S_PORT I2S_NUM_0
 
 void setup() {
   Serial.begin(115200);
+  Serial.println("----------Inference--------"); 
   i2s_config_t i2s_config = {
     .mode = (i2s_mode_t)(I2S_MODE_MASTER | I2S_MODE_RX),
     .sample_rate = 16000,
