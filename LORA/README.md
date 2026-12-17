@@ -1,3 +1,15 @@
+
+# PCB pour LORA esp32C3
+
+<img width="740" height="669" alt="image" src="https://github.com/user-attachments/assets/22931645-80a7-4be6-8a79-eb2a10bb1402" />
+
+PCB généré par IA (!)
+
+<img width="264" height="201" alt="image" src="https://github.com/user-attachments/assets/cc88a5b8-9bc5-4f84-8f46-41d9f29422d0" />
+
+CODE 1262-c3.ino
+
+
 # Tester le composant SX1262
 
 SX1262 est très utilisé pour construire des répondeurs LORA
