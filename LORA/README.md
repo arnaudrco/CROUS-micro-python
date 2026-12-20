@@ -9,21 +9,20 @@ PCB généré par IA (!)
 
 CODE 1262-c3.ino
 
-
-# Tester le composant SX1262
-
-SX1262 est très utilisé pour construire des répondeurs LORA
-
-<img width="476" height="394" alt="image" src="https://github.com/user-attachments/assets/9f05fd3d-b34d-4749-b1fa-491f8090cf9c" />
-
-CODE 1262-test.ino
-
 Certaines puces n'ont pas de contrôle fin de la fréquence (TCXO). Suivant les puces, ajouter l'un ou l'autre pour passer au cristal XTAL
 
      radio.tcxoVoltage = RadioLibTCXOVoltage_t::VoltageNone;
      radio.XTAL = true;
 
 CODE llcc68-c3.ino
+
+# Tester le composant SX1262 de XIAMI
+
+SX1262 est très utilisé pour construire des répondeurs LORA
+
+<img width="476" height="394" alt="image" src="https://github.com/user-attachments/assets/9f05fd3d-b34d-4749-b1fa-491f8090cf9c" />
+
+CODE 1262-test.ino
 
 Pas toujours simple à brancher ; site pour les pins pour les applications commerciales 
 
