@@ -18,6 +18,13 @@ SX1262 est très utilisé pour construire des répondeurs LORA
 
 CODE 1262-test.ino
 
+Certaines puces n'ont pas de contrôle fin de la fréquence (TCXO). Suivant les puces, ajouter l'un ou l'autre pour passer au cristal XTAL
+
+     radio.tcxoVoltage = RadioLibTCXOVoltage_t::VoltageNone;
+     radio.XTAL = true;
+
+CODE llcc68-c3.ino
+
 Pas toujours simple à brancher ; site pour les pins pour les applications commerciales 
 
 https://github.com/radiolib-org/RadioBoards/tree/main
