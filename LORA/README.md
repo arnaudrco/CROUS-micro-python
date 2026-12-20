@@ -1,11 +1,11 @@
 
 # PCB pour LORA esp32C3
 
-<img width="740" height="669" alt="image" src="https://github.com/user-attachments/assets/22931645-80a7-4be6-8a79-eb2a10bb1402" />
+<img width="740" alt="image" src="https://github.com/user-attachments/assets/22931645-80a7-4be6-8a79-eb2a10bb1402" />
 
 PCB généré par IA (!)
 
-<img width="264" height="201" alt="image" src="https://github.com/user-attachments/assets/cc88a5b8-9bc5-4f84-8f46-41d9f29422d0" />
+<img width="264"  alt="image" src="https://github.com/user-attachments/assets/cc88a5b8-9bc5-4f84-8f46-41d9f29422d0" />
 
 CODE 1262-c3.ino
 
@@ -16,11 +16,14 @@ Certaines puces n'ont pas de contrôle fin de la fréquence (TCXO). Suivant les 
 
 CODE llcc68-c3.ino
 
+<img width="406"  alt="image" src="https://github.com/user-attachments/assets/eec4db64-b70a-40f0-ab7e-542b10238c6c" />
+
+
 # Tester le composant SX1262 de XIAMI
 
 SX1262 est très utilisé pour construire des répondeurs LORA
 
-<img width="476" height="394" alt="image" src="https://github.com/user-attachments/assets/9f05fd3d-b34d-4749-b1fa-491f8090cf9c" />
+<img width="476" alt="image" src="https://github.com/user-attachments/assets/9f05fd3d-b34d-4749-b1fa-491f8090cf9c" />
 
 CODE 1262-test.ino
 
@@ -31,13 +34,13 @@ https://github.com/radiolib-org/RadioBoards/tree/main
 
 # afficher avec python sur écran 128 x 64
 
-<img width="394" height="567" alt="image" src="https://github.com/user-attachments/assets/7e2c844a-3bae-4376-81d4-c32ce8a9756f" />
+<img width="394"  alt="image" src="https://github.com/user-attachments/assets/7e2c844a-3bae-4376-81d4-c32ce8a9756f" />
 
 CODE : ST7567.py et test_ST7567.py
 
 # Balise en Python
 
-<img width="400" height="415" alt="image" src="https://github.com/user-attachments/assets/2a0125a2-dd0f-40ac-99a9-e4fa95537eb4" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/2a0125a2-dd0f-40ac-99a9-e4fa95537eb4" />
 
 Balise Python avec module LORA LR30
 
@@ -51,13 +54,13 @@ CODE hello.py
 
 Ce n'est pas encore la fonction "feed" ; 1 ligne reste en mode inversé et 7 lignes sont affichées
 
-<img width="585" height="609" alt="image" src="https://github.com/user-attachments/assets/960550c8-7c1c-4873-b631-ce22f265f434" />
+<img width="585" alt="image" src="https://github.com/user-attachments/assets/960550c8-7c1c-4873-b631-ce22f265f434" />
 
 12864-c3-hello-print.ino
 
 # Balise 12864 avec esp8266
 
-<img width="607" height="590" alt="image" src="https://github.com/user-attachments/assets/b31d8982-db14-47f6-b099-8f4bca3ee4db" />
+<img width="607" alt="image" src="https://github.com/user-attachments/assets/b31d8982-db14-47f6-b099-8f4bca3ee4db" />
 
 12864-esp-tab.ino
 
@@ -74,7 +77,7 @@ Ce n'est pas encore la fonction "feed" ; 1 ligne reste en mode inversé et 7 lig
 - GND | GND
 
 
-<img width="554" height="617" alt="image" src="https://github.com/user-attachments/assets/6e9af0b1-67e1-49f0-a98f-c7b2e6fbf39c" />
+<img width="554" alt="image" src="https://github.com/user-attachments/assets/6e9af0b1-67e1-49f0-a98f-c7b2e6fbf39c" />
 
 12864-c3-balise.ino
 
@@ -85,7 +88,7 @@ code pour balise avec RSSI
 
 il faut un fil de mise à zero M0 et M1 pour les modules EBYTE 
 
-<img width="347" height="588" alt="image" src="https://github.com/user-attachments/assets/88fb0eff-8f93-4201-beb7-307c220f5518" />
+<img width="347" alt="image" src="https://github.com/user-attachments/assets/88fb0eff-8f93-4201-beb7-307c220f5518" />
 
 
 une balise affichant la qualité de la transmission (RSSI) ; pour les modules DX SMART (LR22 ici) il n'est pas nécessaire de shunter M0 M1
