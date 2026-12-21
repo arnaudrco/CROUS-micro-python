@@ -19,13 +19,15 @@ CODE llcc68-c3.ino
 <img width="406"  alt="image" src="https://github.com/user-attachments/assets/eec4db64-b70a-40f0-ab7e-542b10238c6c" />
 
 
-# Tester le composant SX1262 de XIAMI
+# Tester le composant SX1262 de XIA
 
 SX1262 est très utilisé pour construire des répondeurs LORA
 
 <img width="476" alt="image" src="https://github.com/user-attachments/assets/9f05fd3d-b34d-4749-b1fa-491f8090cf9c" />
 
-CODE 1262-test.ino
+CODE esp8266 1262-test.ino
+
+CODE esp32C3 1262.ino
 
 Pas toujours simple à brancher ; site pour les pins pour les applications commerciales 
 
