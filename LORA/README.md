@@ -1,5 +1,8 @@
 # SX1262 de XIA
 
+<img width="1032" alt="image" src="https://github.com/user-attachments/assets/1384df2f-4848-4057-960b-35463e80e46c" />
+
+
 SX1262 est très utilisé pour construire des répondeurs LORA
 
 <img width="476" alt="image" src="https://github.com/user-attachments/assets/9f05fd3d-b34d-4749-b1fa-491f8090cf9c" />
