@@ -7,7 +7,7 @@ SX1262 est très utilisé pour construire des répondeurs LORA
 
 <img width="476" alt="image" src="https://github.com/user-attachments/assets/9f05fd3d-b34d-4749-b1fa-491f8090cf9c" />
 
-CODE esp8266 1262-test.ino
+CODE esp8266 1262-test.ino ou SX1262_PingPong_8266.ino
 
 CODE esp32C3 1262.ino
 
