@@ -1,3 +1,10 @@
+# Python esp32C3
+
+https://github.com/ehong-tl/micropySX126X
+
+<img width="658" alt="image" src="https://github.com/user-attachments/assets/d9bc8d61-8b96-4945-8185-184c0e8f6c1d" />
+
+
 # SX1262 de XIA
 
 <img width="1032" alt="image" src="https://github.com/user-attachments/assets/1384df2f-4848-4057-960b-35463e80e46c" />
