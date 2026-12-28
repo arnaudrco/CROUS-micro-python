@@ -1,9 +1,14 @@
 # Python esp32C3
 
+j'ai pris la version C3 de XIAO 
+
+<img width="635" height="383" alt="image" src="https://github.com/user-attachments/assets/e7305d13-e7d1-4bd0-bde2-9149c238e5b0" />
+
 La librairie sx126x  github.com/ehong-tl/micropySX126X  est [ICI](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/micropySX126X-master.zip)
 
 <img width="658" alt="image" src="https://github.com/user-attachments/assets/d9bc8d61-8b96-4945-8185-184c0e8f6c1d" />
 
+CODE esp32c3.py
 
 # SX1262 de XIA
 
