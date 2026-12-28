@@ -1,3 +1,4 @@
+# lib micropySX126X télécharger les 3 fichers sx1262 sx126x _sx126x
 from sx1262 import SX1262
 import time
 
