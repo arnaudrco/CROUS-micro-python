@@ -1,8 +1,6 @@
 # Python esp32C3
 
-[LIB](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/micropySX126X-master.zip)
-
-La librairie sx126x est disponible github.com/ehong-tl/micropySX126X
+La librairie sx126x  github.com/ehong-tl/micropySX126X  est [ICI](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/micropySX126X-master.zip)
 
 <img width="658" alt="image" src="https://github.com/user-attachments/assets/d9bc8d61-8b96-4945-8185-184c0e8f6c1d" />
 
