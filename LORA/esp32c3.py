@@ -12,7 +12,8 @@ def cb(events):
 #sx = SX1262(spi_bus=1, clk=10, mosi=11, miso=12, cs=3, irq=20, rst=15, gpio=2)
 #sx = SX1262(spi_bus=1, clk=2, mosi=4, miso=3, cs=1, irq=20, rst=21, gpio=0)
 #sx = SX1262(spi_bus=1, clk=2, mosi=4, miso=3, cs=8, irq=5, rst=7, gpio=6)
-sx = SX1262(spi_bus=1, clk=2, mosi=4, miso=3, cs=9, irq=6, rst=8, gpio=7)
+#sx = SX1262(spi_bus=1, clk=2, mosi=4, miso=3, cs=9, irq=6, rst=8, gpio=7)
+sx = SX1262(spi_bus=1, clk=2, mosi=4, miso=3, cs=9, irq=6, rst=7, gpio=8)
 
 # LoRa
 sx.begin(freq=923, bw=500.0, sf=12, cr=8, syncWord=0x12,
@@ -35,3 +36,4 @@ sx.setBlockingCallback(False, cb)
 while True:
     sx.send(b'Ping')
     time.sleep(10)
+
