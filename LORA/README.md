@@ -1,16 +1,18 @@
-# Python esp32C3
+# Balise LORA Python esp32C3
+
+2 broches sont en l'air. Balise LORA écrite en Python pour esp32C3 et sx1262 XIAO très économique
+
+<img width="182" alt="image" src="https://github.com/user-attachments/assets/dd24b3ac-5cd6-4f82-98f4-3f03c7ac2b9d" />
 
 j'ai pris la version C3 de XIAO 
 
-<img width="635" height="383" alt="image" src="https://github.com/user-attachments/assets/e7305d13-e7d1-4bd0-bde2-9149c238e5b0" />
+<img width="635" alt="image" src="https://github.com/user-attachments/assets/e7305d13-e7d1-4bd0-bde2-9149c238e5b0" />
 
 La librairie sx126x  github.com/ehong-tl/micropySX126X  est [ICI](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/micropySX126X-master.zip)
 
 <img width="658" alt="image" src="https://github.com/user-attachments/assets/d9bc8d61-8b96-4945-8185-184c0e8f6c1d" />
 
 CODE esp32c3.py
-
-# SX1262 de XIA
 
 <img width="1032" alt="image" src="https://github.com/user-attachments/assets/1384df2f-4848-4057-960b-35463e80e46c" />
 
@@ -23,13 +25,8 @@ CODE esp8266 1262-test.ino ou SX1262_PingPong_8266.ino
 
 CODE esp32C3 1262.ino
 
-Pas toujours simple à brancher ; site pour les pins pour les applications commerciales 
-
 https://github.com/radiolib-org/RadioBoards/tree/main
 
-
-
-![Uploading image.png…]()
 
 # PCB pour LORA esp32C3
 
