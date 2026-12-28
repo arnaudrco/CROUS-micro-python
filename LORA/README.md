@@ -1,4 +1,4 @@
-# Balise LORA Python esp32C3
+# Balise LORA Python 
 
 2 broches sont en l'air. Balise LORA écrite en Python pour esp32C3 et sx1262 XIAO très économique
 
