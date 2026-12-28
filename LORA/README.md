@@ -16,6 +16,9 @@ CODE esp32c3.py
 
 <img width="1032" alt="image" src="https://github.com/user-attachments/assets/1384df2f-4848-4057-960b-35463e80e46c" />
 
+Pour esp32s3 de XIAO prendre
+
+    sx = SX1262(spi_bus=1, clk=7, mosi=9, miso=8, cs=5, irq=2, rst=3, gpio=4)
 
 SX1262 est très utilisé pour construire des répondeurs LORA
 
