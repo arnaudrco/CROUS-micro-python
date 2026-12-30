@@ -1,5 +1,6 @@
 # lib micropySX126X télécharger les 3 fichers sx1262 sx126x _sx126x
 # changer la ligne sx = SX1262(spi_bus=1, clk=7, mosi=9, miso=8, cs=5, irq=2, rst=3, gpio=4) pour esp32S3
+# currentLimit=140.0 pour XIAO
 
 from sx1262 import SX1262
 import time
