@@ -7,6 +7,7 @@ def cb(events):
         msg, err = sx.recv()
         error = SX1262.STATUS[err]
         print('Receive: {}, {}'.format(msg, error))
+        print("RSSI :", sx.getRSSI(), "SNR :", sx.getSNR())
     elif events & SX1262.TX_DONE:
         print('TX done.')
 
