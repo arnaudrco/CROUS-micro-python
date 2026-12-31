@@ -2,6 +2,8 @@
 
 ## Balise LORA avec 2 composants empilés
 
+<img width="1032" alt="image" src="https://github.com/user-attachments/assets/1384df2f-4848-4057-960b-35463e80e46c" />
+
 2 broches sont en l'air. Balise LORA écrite en Python pour esp32C3 et sx1262 XIAO très économique
 
 <img width="182" alt="image" src="https://github.com/user-attachments/assets/dd24b3ac-5cd6-4f82-98f4-3f03c7ac2b9d" />
@@ -15,8 +17,6 @@ La librairie sx126x  github.com/ehong-tl/micropySX126X  est [ICI](https://github
 <img width="658" alt="image" src="https://github.com/user-attachments/assets/d9bc8d61-8b96-4945-8185-184c0e8f6c1d" />
 
 CODE esp32c3.py
-
-<img width="1032" alt="image" src="https://github.com/user-attachments/assets/1384df2f-4848-4057-960b-35463e80e46c" />
 
 Pour esp32s3 de XIAO prendre
 
