@@ -1,5 +1,7 @@
 # Balise LORA Python 
 
+## Balise LORA avec 2 composants empilés
+
 2 broches sont en l'air. Balise LORA écrite en Python pour esp32C3 et sx1262 XIAO très économique
 
 <img width="182" alt="image" src="https://github.com/user-attachments/assets/dd24b3ac-5cd6-4f82-98f4-3f03c7ac2b9d" />
@@ -30,8 +32,11 @@ CODE esp32C3 1262.ino
 
 https://github.com/radiolib-org/RadioBoards/tree/main
 
+## Balise LORA avec un PCB maison
 
-# PCB pour LORA esp32C3
+<img width="386" alt="image" src="https://github.com/user-attachments/assets/26abbc0e-971e-4c74-bb86-766a733815d9" />
+
+CODE esp32c3_tcxo.py
 
 <img width="740" alt="image" src="https://github.com/user-attachments/assets/22931645-80a7-4be6-8a79-eb2a10bb1402" />
 
@@ -52,7 +57,7 @@ CODE llcc68-c3.ino
 
 
 
-# afficher avec python sur écran 128 x 64
+# afficher avec python sur écran 128 x 64 
 
 <img width="394"  alt="image" src="https://github.com/user-attachments/assets/7e2c844a-3bae-4376-81d4-c32ce8a9756f" />
 
