@@ -8,6 +8,7 @@ import time
 from machine import Pin, SoftI2C
 import ssd1306
 
+i = 0
 i2c = SoftI2C(scl=Pin(6), sda=Pin(7), freq=400000)
 print("Adresses I2C :", [hex(a) for a in i2c.scan()])   # doit afficher 0x3c
 oled = ssd1306.SSD1306_I2C(128, 64, i2c, addr=0x3C)
@@ -25,27 +26,33 @@ def cb(events):
         print('Receive: {}, {}'.format(msg, error))
         oled.fill(0)
         oled.text("RSSI:", 0, 0)
-        oled.text(str(sx.getRSSI()), 0, 16)
-        oled.text("SNR:", 0, 26)
-        oled.text(str(sx.getSNR()), 0, 36)
-        oled.text(str(msg), 0, 46)
+        oled.text(str(sx.getRSSI()), 40, 0)
+        oled.text("SNR:", 0, 20)
+        oled.text(str(sx.getSNR()), 40, 20)
+        oled.text(str(msg), 0, 40)
         oled.show()
         print("RSSI :", sx.getRSSI(), "SNR :", sx.getSNR())
     elif events & SX1262.TX_DONE:
         print('TX done.')
+        oled.text(str(i), 0, 50)
+        oled.show()
 
 
-# sx = SX1262(spi_bus=1, clk=2, mosi=4, miso=3, cs=9, irq=6, rst=7, gpio=8)
+#sx = SX1262(spi_bus=1, clk=2, mosi=4, miso=3, cs=9, irq=6, rst=7, gpio=8)
 sx = SX1262(spi_bus=1, clk=2, mosi=1, miso=0, cs=3, irq=10, rst=4, gpio=20)
 
 # LoRa
+#sx.begin(freq=868.0, bw=125.0, sf=9, cr=5, syncWord=0x12, power=22, currentLimit=100.0, preambleLength=8, implicit=False, implicitLen=0xFF, crcOn=True, txIq=False, rxIq=False, tcxoVoltage=0, useRegulatorLDO=False, blocking=True)
 sx.begin(freq=868.0, bw=125.0, sf=9, cr=5, syncWord=0x12, power=22, currentLimit=100.0, preambleLength=8, implicit=False, implicitLen=0xFF, crcOn=True, txIq=False, rxIq=False, tcxoVoltage=1.8, useRegulatorLDO=False, blocking=True)
+
 
 sx.setBlockingCallback(False, cb)
 
 while True:
-    sx.send(b'Ping')
-    time.sleep(10)
+    sx.send(b'test')
+    i += 1
+    time.sleep(3)
+
 
 
 
